@@ -1,0 +1,6 @@
+# Build output
+dist/
+.vscode/
+
+# Private voice recordings
+recordings/

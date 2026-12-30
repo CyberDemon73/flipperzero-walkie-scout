@@ -1,0 +1,15 @@
+App(
+    appid="walkie_scout",
+    name="Walkie Scout",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="walkie_scout_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    sources=["*.c", "!tests"],
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_category="Sub-GHz",
+    fap_description="Find, hear and record FM walkie-talkies (400-464 MHz)",
+    fap_author="CyberDemon73",
+    fap_weburl="https://github.com/CyberDemon73/flipperzero-walkie-scout",
+)
